@@ -5,7 +5,7 @@
   "type": "module",
   "dependencies": {
     "@sinclair/typebox": "0.34.48",
-    "ws": "8.18.2"
+    "ws": "8.23.1"
   },
   "openclaw": {
     "extensions": [
@@ -13,6 +13,6 @@
     ]
   },
   "devDependencies": {
-    "openclaw": "^2026.3.13"
+    "openclaw": "^2026.12.4"
   }
 }
